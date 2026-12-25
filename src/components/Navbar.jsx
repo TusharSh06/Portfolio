@@ -21,7 +21,7 @@ const Navbar = () => {
     { id: 'experience', label: 'Experience', href: '#experience', isRoute: false },
     { id: 'certificates', label: 'Certificates', href: '#certificates', isRoute: false },
     { id: 'contact', label: 'Contact', href: '#contact', isRoute: false },
-    { id: 'services', label: 'Services', href: '/services', isRoute: true }
+    // { id: 'services', label: 'Services', href: '/services', isRoute: true }
   ]
 
   // Dedicated Links for Services Page
